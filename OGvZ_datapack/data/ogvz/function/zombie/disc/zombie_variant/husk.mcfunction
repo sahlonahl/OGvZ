@@ -4,9 +4,8 @@
 clear @s
 effect clear @s
 
-# Fully heal and saturate the player.
-effect give @s minecraft:instant_health 1 5 true
-effect give @s minecraft:saturation 1 20 true
+# Give player temporary spawn effects
+execute as @s at @s run function ogvz:zombie/spawn_effects
 
 # Remove tags, attributes and clear scoreboards off the player.
 execute as @s at @s run function ogvz:misc/remove_tags
@@ -141,6 +140,7 @@ give @s minecraft:music_disc_13[ \
   minecraft:item_name="Iron Dagger", \
   minecraft:item_model="ogvz:iron_dagger", \
   minecraft:rarity="common", \
+  minecraft:enchantments={"minecraft:sharpness":4,}, \
   minecraft:attribute_modifiers=[ \
     { \
       id:"minecraft:base_attack_damage", \
@@ -152,23 +152,19 @@ give @s minecraft:music_disc_13[ \
     { \
       id:"minecraft:base_attack_speed", \
       type:"minecraft:attack_speed", \
-      amount:19996.0, \
+      amount:-2.4, \
       operation:"add_value", \
       slot:"mainhand", \
-      display:{ \
-        type:"override", \
-        value:{text:" ∞ Attack Speed",color:"dark_green"} \
-      } \
     }, \
     { \
       id:"minecraft:entity_interaction_range.mainhand", \
       type:"minecraft:entity_interaction_range", \
-      amount:-0.5, \
+      amount:0.0, \
       operation:"add_value", \
       slot:"mainhand", \
       display:{ \
         type:"override", \
-        value:{text:" 2.5 Attack Reach",color:"dark_green"} \
+        value:{text:" 3 Attack Reach",color:"dark_green"} \
       } \
     } \
   ], \

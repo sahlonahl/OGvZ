@@ -99,6 +99,7 @@ scoreboard objectives add ogvz.marker.glowing_shell.duration.ticks dummy
 scoreboard objectives add ogvz.marker.glowing_shell.duration.seconds dummy
 scoreboard objectives add ogvz.marker.pollen_bomb.heal_cooldown.ticks dummy
 scoreboard objectives add ogvz.marker.pollen_bomb.lifetime.ticks dummy
+scoreboard objectives add ogvz.marker.pollen_bomb.flight.ticks dummy
 scoreboard objectives add ogvz.marker.ender_portal.animation.ticks dummy
 
 ### Dwarf scoreboards

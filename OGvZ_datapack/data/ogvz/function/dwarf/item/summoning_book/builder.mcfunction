@@ -25,4 +25,7 @@ playsound minecraft:ui.stonecutter.take_result player @a ~ ~ ~ 1 1
 particle minecraft:spit ~ ~1 ~ 0.25 0.5 0.25 0 10
 
 # Give the player the transmutation items.
+# build phase blocks are 4x mob phase blocks
 loot give @s loot ogvz:dwarf/summoning_book/builder
+loot give @s loot ogvz:dwarf/summoning_book/builder_mob_phase
+

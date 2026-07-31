@@ -46,8 +46,8 @@ scoreboard objectives add temp.infested_block_count dummy
 # Clear 3 x 3 x 3 area around the infestation markers in proximity of 32 blocks and add the amount of blocks cleared to the infestation marker's scoreboard.
 execute as @e[type=minecraft:marker,tag=ogvz.infestation,distance=..32] at @s store result score @s temp.infested_block_count run fill ~-1 ~-1 ~-1 ~1 ~1 ~1 minecraft:air replace #ogvz:infested_blocks
 
-# Clear all infested blocks in a 32 x 32 x 32 area around the player.
-execute store result score @s temp.infested_block_count run fill ~-16 ~-16 ~-16 ~16 ~16 ~16 minecraft:air replace #ogvz:infested_blocks
+# Clear all infested blocks in a 16 x 16 x 16 area around the player.
+execute as @s at @s store result score @s temp.infested_block_count run fill ~-8 ~-8 ~-8 ~8 ~8 ~8 minecraft:air replace #ogvz:infested_blocks
 
 # Add all the blocks cleared to the player's scoreboard.
 scoreboard players operation @s temp.infested_block_count += @e[type=minecraft:marker,tag=ogvz.infestation,distance=..32] temp.infested_block_count

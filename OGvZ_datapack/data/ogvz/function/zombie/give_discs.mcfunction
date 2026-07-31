@@ -12,9 +12,13 @@ execute as @s at @s if score &ogvz ogvz.game.boss matches 2 run function ogvz:gi
 execute as @s at @s if score &ogvz ogvz.game.boss matches 3 run function ogvz:give/disc/zombie/guardian
 execute as @s at @s if score &ogvz ogvz.game.boss matches 4 run function ogvz:give/disc/zombie/pillager
 
-# Common class (~40%)
-execute as @s at @s if predicate {condition:"minecraft:random_chance",chance:0.30} run function ogvz:give/disc/zombie/creeper
+# Spider (100%)
 execute as @s at @s run function ogvz:give/disc/zombie/spider
+
+# Common class (~30%)
+execute as @s at @s if predicate {condition:"minecraft:random_chance",chance:0.30} run function ogvz:give/disc/zombie/creeper
+execute as @s at @s run function ogvz:zombie/give_zombie_variant
+execute as @s at @s run function ogvz:zombie/give_skeleton_variant
 
 # Uncommon class (~15%)
 execute as @s at @s if predicate {condition:"minecraft:random_chance",chance:0.15} run function ogvz:give/disc/zombie/bee

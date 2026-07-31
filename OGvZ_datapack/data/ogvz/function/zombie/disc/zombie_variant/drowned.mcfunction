@@ -4,9 +4,8 @@
 clear @s
 effect clear @s
 
-# Fully heal and saturate the player.
-effect give @s minecraft:instant_health 1 5 true
-effect give @s minecraft:saturation 1 20 true
+# Give player temporary spawn effects
+execute as @s at @s run function ogvz:zombie/spawn_effects
 
 # Remove tags, attributes and clear scoreboards off the player.
 execute as @s at @s run function ogvz:misc/remove_tags
@@ -169,7 +168,7 @@ give @s minecraft:trident[ \
       slot:"mainhand", \
       display:{ \
         type:"override", \
-        value:{text:" 3.5 Attack Reach",color:"dark_green"} \
+        value:{text:" 4.0 Attack Reach",color:"dark_green"} \
       } \
     } \
   ], \
@@ -219,12 +218,12 @@ execute as @s at @s if predicate {condition:"minecraft:random_chance",chance:0.5
       { \
         id:"minecraft:entity_interaction_range.mainhand", \
         type:"minecraft:entity_interaction_range", \
-        amount:0.5, \
+        amount:1.0, \
         operation:"add_value", \
         slot:"mainhand", \
         display:{ \
           type:"override", \
-          value:{text:" 3.5 Attack Reach",color:"dark_green"} \
+          value:{text:" 1.0 Attack Reach",color:"dark_green"} \
         } \
       } \
     ], \
@@ -246,6 +245,13 @@ execute as @s at @s if predicate {condition:"minecraft:random_chance",chance:0.5
         } \
       ] \
     } \
+  ]
+# Stone Sword
+#give @s minecraft:stone_sword[ \
+  minecraft:enchantments={ \
+      "minecraft:sharpness":4, \
+    }, \
+  minecraft:unbreakable={} \
   ]
 # Steak x64
 give @s minecraft:cooked_beef 64

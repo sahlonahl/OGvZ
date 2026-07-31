@@ -4,9 +4,8 @@
 clear @s
 effect clear @s
 
-# Fully heal and saturate the player.
-effect give @s minecraft:instant_health 1 5 true
-effect give @s minecraft:saturation 1 20 true
+# Give player temporary spawn effects
+execute as @s at @s run function ogvz:zombie/spawn_effects
 
 # Remove tags, attributes and clear scoreboards off the player.
 execute as @s at @s run function ogvz:misc/remove_tags

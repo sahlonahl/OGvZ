@@ -33,6 +33,7 @@ execute as @a at @s run function ogvz:tick/active_detect
 # Cooldown/warmup/timer functions
 execute as @a at @s run function ogvz:tick/active_cooldown
 execute as @a[tag=ogvz.zombie.punish,tag=ogvz.zombie.class] at @s run function ogvz:tick/punish_timer
+execute as @e[type=minecraft:splash_potion,tag=pollen.bomb] at @s run function ogvz:tick/pollen_bomb_timer
 
 # Custom functions
 execute as @a at @s run function ogvz:tick/custom_bars

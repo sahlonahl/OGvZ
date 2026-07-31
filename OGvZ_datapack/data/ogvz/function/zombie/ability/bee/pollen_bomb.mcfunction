@@ -30,7 +30,7 @@ execute as @n[type=minecraft:marker,tag=temp.vector] at @s run tp @s ^ ^ ^0.5
 
 # Summon a water splash potion that looks like the pollen bomb and explodes with orange particles.
 execute anchored eyes positioned ^ ^ ^ run summon minecraft:splash_potion ~ ~ ~ { \
-  Tags:["temp.processing"], \
+  Tags:["temp.processing","pollen.bomb"], \
   Item:{ \
     id:"minecraft:honey_bottle", \
     count:1, \
@@ -44,6 +44,9 @@ execute anchored eyes positioned ^ ^ ^ run summon minecraft:splash_potion ~ ~ ~ 
 # Summon a marker and make it ride the splash potion.
 summon minecraft:marker ~ ~ ~ {Tags:["ogvz.projectile.pollen_bomb","temp.processing"]}
 ride @n[type=minecraft:marker,tag=temp.processing] mount @n[type=minecraft:splash_potion,tag=temp.processing]
+
+# set the flight time scoreboard on the pollen bomb (3 seconds)
+scoreboard players set @n[type=minecraft:splash_potion,tag=temp.processing] ogvz.marker.pollen_bomb.flight.ticks 60
 
 # Set the lifetime and heal cooldown scoreboards on the pollen bomb.
 scoreboard players set @n[type=minecraft:marker,tag=temp.processing] ogvz.marker.pollen_bomb.lifetime.ticks 350
