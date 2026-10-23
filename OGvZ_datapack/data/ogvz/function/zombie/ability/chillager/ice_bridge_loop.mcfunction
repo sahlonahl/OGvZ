@@ -1,4 +1,5 @@
 #> Description: Ray casting loop for placing down ice blocks.
+# called by ice_bridge.mcfunction
 
 # Stops ray casting if ray is inside a solid block, is too far from the origin or has hit a player.
 execute unless block ~ ~ ~ #ogvz:go_through unless block ~ ~ ~ minecraft:packed_ice run return 0

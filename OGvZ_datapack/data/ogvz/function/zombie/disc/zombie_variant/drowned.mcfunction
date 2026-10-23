@@ -140,7 +140,7 @@ item replace entity @s hotbar.7 with minecraft:shield[ \
 # Worn Trident
 give @s minecraft:trident[ \
   minecraft:item_name="Worn Trident", \
-  minecraft:enchantments={"minecraft:riptide":3,knockback:1,sharpness:3}, \
+  minecraft:enchantments={"minecraft:riptide":2,knockback:1,sharpness:3}, \
   minecraft:lore=[ \
     {text:"Disables Shields",color:"gray",italic:false} \
   ], \
@@ -163,12 +163,12 @@ give @s minecraft:trident[ \
     { \
       id:"minecraft:entity_interaction_range.mainhand", \
       type:"minecraft:entity_interaction_range", \
-      amount:1.0, \
+      amount:0.0, \
       operation:"add_value", \
       slot:"mainhand", \
       display:{ \
         type:"override", \
-        value:{text:" 4.0 Attack Reach",color:"dark_green"} \
+        value:{text:" 3.0 Attack Reach",color:"dark_green"} \
       } \
     } \
   ], \
@@ -218,12 +218,12 @@ execute as @s at @s if predicate {condition:"minecraft:random_chance",chance:0.5
       { \
         id:"minecraft:entity_interaction_range.mainhand", \
         type:"minecraft:entity_interaction_range", \
-        amount:1.0, \
+        amount:0.0, \
         operation:"add_value", \
         slot:"mainhand", \
         display:{ \
           type:"override", \
-          value:{text:" 1.0 Attack Reach",color:"dark_green"} \
+          value:{text:" 3.0 Attack Reach",color:"dark_green"} \
         } \
       } \
     ], \

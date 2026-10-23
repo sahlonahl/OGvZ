@@ -31,6 +31,9 @@ attribute @s minecraft:fall_damage_multiplier modifier remove ogvz:ender_portal.
 attribute @s minecraft:attack_damage modifier remove ogvz:dragon_form.attack_damage
 attribute @s minecraft:movement_speed modifier remove ogvz:dragon_form.movement_speed
 
+# Husk - health increase
+attribute @s minecraft:max_health modifier remove ogvz:husk.max_health
+
 # Spider - base attributes
 attribute @s minecraft:movement_speed modifier remove ogvz:spider.movement_speed
 attribute @s minecraft:jump_strength modifier remove ogvz:spider.jump_strength

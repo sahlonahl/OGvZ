@@ -1,4 +1,5 @@
 #> Description: Function tree for items/abilities that last more than 1 tick.
+# called by tick.mcfunction
 
 # Dwarves - Pearl Rod
 execute as @a[tag=ogvz.mana.teleporting,scores={ogvz.dwarf.pearl_rod.warmup.seconds=..0}] at @s run function ogvz:dwarf/item/pearl_rod_teleport
@@ -32,7 +33,7 @@ execute as @e[type=minecraft:area_effect_cloud,tag=ogvz.projectile.eggsplosive_e
 execute as @a[tag=ogvz.zombie.class.chillager] at @s run function ogvz:zombie/ability/chillager/invisibility_change
 
 # Chillager - Ice Bridge
-execute as @e[type=minecraft:marker,tag=ogvz.ice] at @s run function ogvz:zombie/ability/chillager/ice_bridge_melt
+#execute as @e[type=minecraft:marker,tag=ogvz.ice] at @s run function ogvz:zombie/ability/chillager/ice_bridge_melt
 
 # Snowman - Snowball Barrage
 execute as @e[type=minecraft:area_effect_cloud,tag=ogvz.projectile.snowball_barrage] at @s run function ogvz:zombie/ability/snowman/snowball_barrage_hit

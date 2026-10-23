@@ -18,6 +18,9 @@ tag @s add ogvz.zombie.class
 tag @s add ogvz.zombie.class.zombie_variant
 tag @s add ogvz.zombie.class.zombie_variant.husk
 
+# Increase health by 4 hearts using attributes.
+attribute @s minecraft:max_health modifier add ogvz:husk.max_health 8 add_value
+
 # Put the player on the husk zombie team.
 team join z0HUSK @s
 
@@ -135,12 +138,8 @@ item replace entity @s weapon.offhand with minecraft:shield[ \
 ]
 
 # Iron Dagger
-give @s minecraft:music_disc_13[ \
-  !minecraft:jukebox_playable, \
-  minecraft:item_name="Iron Dagger", \
-  minecraft:item_model="ogvz:iron_dagger", \
-  minecraft:rarity="common", \
-  minecraft:enchantments={"minecraft:sharpness":4,}, \
+give @s minecraft:iron_sword[ \
+  minecraft:enchantments={"minecraft:sharpness":4}, \
   minecraft:attribute_modifiers=[ \
     { \
       id:"minecraft:base_attack_damage", \
