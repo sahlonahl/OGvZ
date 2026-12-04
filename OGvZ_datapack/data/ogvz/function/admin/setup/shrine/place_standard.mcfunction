@@ -27,7 +27,7 @@ execute at @s positioned ~0.5 ~ ~0.5 align xyz positioned ~ ~-1 ~ run summon min
 execute store result storage ogvz.game.shrine_location lodestone.x int 1 run data get entity @e[type=marker,tag=ogvz.marker.shrine,limit=1] Pos[0]
 execute store result storage ogvz.game.shrine_location lodestone.y int 1 run data get entity @e[type=marker,tag=ogvz.marker.shrine,limit=1] Pos[1]
 execute store result storage ogvz.game.shrine_location lodestone.z int 1 run data get entity @e[type=marker,tag=ogvz.marker.shrine,limit=1] Pos[2]
-#execute store result storage ogvz.game.shrine_location shrine.dim int 1 run data get entity @e[type=marker,tag=ogvz.marker.shrine,limit=1] dimension
+execute store result storage ogvz.game.shrine_location lodestone.dim int 1 run data get entity @s Dimension
 
 # Summon a shrine display marker.
 execute at @s positioned ~0.5 ~ ~0.5 align xyz positioned ~-0.25 ~0.25 ~-0.25 run summon minecraft:block_display ~ ~ ~ { \

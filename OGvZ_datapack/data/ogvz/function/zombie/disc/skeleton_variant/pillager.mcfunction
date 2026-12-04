@@ -103,20 +103,15 @@ item replace entity @s armor.feet with minecraft:leather_boots[ \
 
 ### Give the player all the pillager items.
 # Crossbow
-give @s minecraft:crossbow[ \
-  minecraft:unbreakable={}, \
-  minecraft:enchantments={ \
-    "minecraft:power":5, \
-    "minecraft:infinity":1, \
-    "minecraft:quick_charge":3 \
-  } \
-]
+loot give @s loot ogvz:monster/pillager_crossbow
 # Vines x64
 give @s minecraft:vine 32
 # Steak x64
 give @s minecraft:cooked_beef 64
 # Arrow x1
 give @s minecraft:arrow 1
+# 15% chance of getting 16 fireworks
+execute if predicate {condition:"random_chance",chance:0.15} run give @s firework_rocket[fireworks={explosions:[{shape:"small_ball",colors:[I;11546150]},{shape:"small_ball",colors:[I;11546150]},{shape:"small_ball",colors:[I;11546150]},{shape:"small_ball",colors:[I;11546150]}]}]
 
 # give the player a shrine tracking compass
 function ogvz:zombie/shrine_compass

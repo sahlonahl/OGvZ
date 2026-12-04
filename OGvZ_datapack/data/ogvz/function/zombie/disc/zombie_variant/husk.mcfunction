@@ -18,8 +18,8 @@ tag @s add ogvz.zombie.class
 tag @s add ogvz.zombie.class.zombie_variant
 tag @s add ogvz.zombie.class.zombie_variant.husk
 
-# Increase health by 4 hearts using attributes.
-attribute @s minecraft:max_health modifier add ogvz:husk.max_health 8 add_value
+# Increase speed by 20% hearts using attributes.
+attribute @s minecraft:movement_speed modifier add ogvz:husk.movement_speed .2 add_value
 
 # Put the player on the husk zombie team.
 team join z0HUSK @s
@@ -139,31 +139,37 @@ item replace entity @s weapon.offhand with minecraft:shield[ \
 
 # Iron Dagger
 give @s minecraft:iron_sword[ \
+  minecraft:item_name="Iron Dagger", \
+  minecraft:item_model="ogvz:iron_dagger", \
   minecraft:enchantments={"minecraft:sharpness":4}, \
   minecraft:attribute_modifiers=[ \
     { \
       id:"minecraft:base_attack_damage", \
       type:"minecraft:attack_damage", \
-      amount:6.0, \
+      amount:4.0, \
       operation:"add_value", \
       slot:"mainhand" \
     }, \
     { \
       id:"minecraft:base_attack_speed", \
       type:"minecraft:attack_speed", \
-      amount:-2.4, \
-      operation:"add_value", \
-      slot:"mainhand", \
-    }, \
-    { \
-      id:"minecraft:entity_interaction_range.mainhand", \
-      type:"minecraft:entity_interaction_range", \
-      amount:0.0, \
+      amount:0, \
       operation:"add_value", \
       slot:"mainhand", \
       display:{ \
         type:"override", \
-        value:{text:" 3 Attack Reach",color:"dark_green"} \
+        value:{text:" Fast Attack Speed",color:"dark_green"} \
+      } \
+    }, \
+    { \
+      id:"minecraft:entity_interaction_range.mainhand", \
+      type:"minecraft:entity_interaction_range", \
+      amount:-0.5, \
+      operation:"add_value", \
+      slot:"mainhand", \
+      display:{ \
+        type:"override", \
+        value:{text:" 2.5 Attack Reach",color:"dark_green"} \
       } \
     } \
   ], \

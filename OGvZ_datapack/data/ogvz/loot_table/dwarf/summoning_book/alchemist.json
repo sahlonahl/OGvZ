@@ -146,10 +146,6 @@
                     "color": "blue"
                   },
                   {
-                    "text": "Shift click to activate slow falling.",
-                    "color": "blue"
-                  },
-                  {
                     "text": "Requires 20 mana",
                     "color": "red",
                     "italic": false

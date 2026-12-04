@@ -167,23 +167,6 @@ give @s minecraft:golden_axe[ \
 ]
 # Steak x32
 give @s minecraft:cooked_beef 32
-# Undying Bond
-give @s minecraft:carrot_on_a_stick[ \
-  minecraft:custom_data={passive_id:6000}, \
-  minecraft:item_model="ogvz:undying_bond", \
-  minecraft:unbreakable={}, \
-  minecraft:item_name={text:"Undying Bond",color:"red"}, \
-  minecraft:lore=[ \
-    {text:"Gain regeneration when near",color:"blue"}, \
-    {text:"another zombie variant.",color:"blue"}, \
-    {text:"Passive Ability",color:"green",italic:false} \
-  ], \
-  minecraft:tooltip_display={ \
-    hidden_components:[ \
-      "minecraft:unbreakable" \
-    ] \
-  } \
-]
 
 # give the player a shrine tracking compass
 function ogvz:zombie/shrine_compass
