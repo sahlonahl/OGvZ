@@ -4,25 +4,8 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:crossbow",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "enchantments": {
-                  "power": 3,
-                  "infinity": 1,
-                  "quick_charge": 5
-                },
-                "minecraft:unbreakable": {}
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:crossbow",
+          "type": "item",
+          "name": "crossbow",
           "functions": [
             {
               "function": "minecraft:set_components",
@@ -39,8 +22,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "minecarft:crossbow",
+          "type": "item",
+          "name": "crossbow",
           "functions": [
             {
               "function": "minecraft:set_components",
@@ -50,6 +33,23 @@
                   "infinity": 1,
                   "quick_charge": 3,
                   "piercing": 3
+                },
+                "minecraft:unbreakable": {}
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "crossbow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "enchantments": {
+                  "power": 3,
+                  "infinity": 1,
+                  "quick_charge": 5
                 },
                 "minecraft:unbreakable": {}
               }

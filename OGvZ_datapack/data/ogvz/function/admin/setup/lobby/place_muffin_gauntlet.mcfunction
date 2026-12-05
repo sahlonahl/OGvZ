@@ -11,7 +11,7 @@ kill @e[type=minecraft:marker,tag=ogvz.marker.lobby]
 forceload add ~ ~
 
 # Place Muffin's lobby template.
-place template ogvz:lobby/muff1n_gauntlet ~-18 ~-10 ~-18
+place template ogvz:lobby/muff1n_gauntlet ~-18 ~-10 ~-18 none none 1 1 strict
 
 # Summon a lobby marker.
 execute at @s align xyz positioned ~0.5 ~ ~0.5 run summon minecraft:marker ~ ~ ~ {Tags:["ogvz.marker.lobby","ogvz.kill_on_reload"]}
