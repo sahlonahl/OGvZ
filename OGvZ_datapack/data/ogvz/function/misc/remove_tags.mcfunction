@@ -59,6 +59,7 @@ tag @s remove ogvz.zombie.class.spider
 # uncommon monsters
 tag @s remove ogvz.zombie.class.bee
 tag @s remove ogvz.zombie.class.blaze
+tag @s remove ogvz.zombie.class.breeze
 tag @s remove ogvz.zombie.class.chicken_nugget
 tag @s remove ogvz.zombie.class.chillager
 tag @s remove ogvz.zombie.class.ocelot

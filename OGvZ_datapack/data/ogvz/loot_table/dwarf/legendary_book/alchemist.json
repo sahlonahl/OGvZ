@@ -44,6 +44,46 @@
           ]
         },
         {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot_on_a_stick",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "Slowfall Potion",
+                  "color": "red"
+                },
+                "minecraft:item_model": "ogvz:magic_slowfall_potion",
+                "minecraft:custom_data": "{active_id:5501}",
+                "minecraft:lore": [
+                  {
+                    "text": "Grants temporary slowfalling.",
+                    "color": "blue"
+                  },
+                  {
+                    "text": "Requires 20 mana",
+                    "color": "red",
+                    "italic": false
+                  },
+                  {
+                    "text": "Active Item",
+                    "color": "green",
+                    "italic": false
+                  }
+                ],
+                "minecraft:unbreakable": {},
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:unbreakable"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
           "type": "item",
           "name": "tipped_arrow",
           "weight": 1,

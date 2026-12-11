@@ -174,6 +174,10 @@ scoreboard objectives add ogvz.blaze.firefly.duration.ticks dummy
 scoreboard objectives add ogvz.blaze.heat_wave.cooldown.ticks dummy
 scoreboard objectives add ogvz.blaze.heat_wave.cooldown.seconds dummy
 
+# Breeze
+scoreboard objectives add ogvz.breeze.wind_charge.cooldown.ticks dummy
+scoreboard objectives add ogvz.breeze.wind_charge.cooldown.seconds dummy
+
 # Chicken Nugget
 scoreboard objectives add ogvz.chicken_nugget.eggsplosive_egg.cooldown.ticks dummy
 scoreboard objectives add ogvz.chicken_nugget.eggsplosive_egg.cooldown.seconds dummy

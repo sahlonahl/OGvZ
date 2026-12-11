@@ -24,7 +24,8 @@ title @s actionbar [ \
 # Play an activation sound.
 playsound minecraft:entity.witch.drink player @a ~ ~ ~ 1 1
 
-# Give the player temporary regeneration and instant health.
+# Give the player all effects.
+effect give @s minecraft:jump_boost 15 3
 effect give @s minecraft:regeneration 5 3
 effect give @s minecraft:instant_health 1 0
 effect give @s minecraft:strength 15 0

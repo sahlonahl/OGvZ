@@ -19,7 +19,7 @@ tag @s add ogvz.zombie.class.zombie_variant
 tag @s add ogvz.zombie.class.zombie_variant.husk
 
 # Increase speed by 200% using attributes.
-attribute @s minecraft:movement_speed modifier add ogvz:husk.movement_speed .2 add_value
+attribute @s minecraft:movement_speed modifier add ogvz:husk.movement_speed .2 add_multiplied_total
 
 # Put the player on the husk zombie team.
 team join z0HUSK @s

@@ -43,6 +43,10 @@ attribute @s minecraft:safe_fall_distance modifier remove ogvz:spider.safe_fall_
 attribute @s minecraft:gravity modifier remove ogvz:blaze.firefly.gravity
 attribute @s minecraft:fall_damage_multiplier modifier remove ogvz:blaze.fall_immunity
 
+# Breeze
+attribute @s minecraft:jump_strength modifier remove ogvz:breeze.jump_strength
+attribute @s minecraft:gravity modifier remove ogvz:breeze.gravity
+
 # Chicken Nugget - base attributes
 attribute @s minecraft:movement_speed modifier remove ogvz:chicken_nugget.movement_speed
 attribute @s minecraft:jump_strength modifier remove ogvz:chicken_nugget.jump_strength

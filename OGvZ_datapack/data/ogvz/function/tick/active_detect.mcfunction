@@ -119,6 +119,7 @@ execute as @s[tag=ogvz.dwarf.class,scores={ogvz.rclick.active_id=5101}] at @s ru
 # baker active legendaries (54xx)
 # alchemist active legendaries (55xx)
 execute as @s[tag=ogvz.mana,scores={ogvz.rclick.active_id=5500}] at @s run function ogvz:dwarf/item/magic_potion/ultimte_potion
+execute as @s[tag=ogvz.mana,scores={ogvz.rclick.active_id=5501}] at @s run function ogvz:dwarf/item/magic_potion/slowfall_potion
 # enchanter active legendaries (56xx)
 
 ### Zombie abilities (6xxx)
@@ -137,6 +138,8 @@ execute as @s[tag=ogvz.zombie.class.skeleton_variant.guardian,scores={ogvz.rclic
 execute as @s[tag=ogvz.zombie.class.creeper,scores={ogvz.rclick.active_id=6200}] at @s run function ogvz:zombie/ability/creeper/explode
 # Spider (621x)
 execute as @s[tag=ogvz.zombie.class.spider,scores={ogvz.rclick.active_id=6210}] at @s run function ogvz:zombie/ability/spider/web
+# Breeze (629x)
+execute as @s[tag=ogvz.zombie.class.breeze,scores={ogvz.rclick.active_id=6290}] at @s run function ogvz:zombie/ability/breeze/wind_charge
 # Blaze (630x)
 execute as @s[tag=ogvz.zombie.class.blaze,scores={ogvz.rclick.active_id=6300}] at @s run function ogvz:zombie/ability/blaze/fireball
 execute as @s[tag=ogvz.zombie.class.blaze,scores={ogvz.rclick.active_id=6301}] at @s run function ogvz:zombie/ability/blaze/firefly

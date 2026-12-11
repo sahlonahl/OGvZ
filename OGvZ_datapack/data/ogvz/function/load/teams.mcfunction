@@ -39,6 +39,7 @@ team add z2SPIDER
 
 # Zombie - Uncommon classes
 team add z3BLAZE
+team add z3BREEZE
 team add z3CHICKEN_NUGGET
 team add z3OCELOT
 team add z3SNOWMAN
@@ -110,6 +111,7 @@ team modify z2SPIDER color red
 
 # Zombie - Uncommon classes
 team modify z3BLAZE color dark_red
+team modify z3BREEZE color dark_red
 team modify z3CHICKEN_NUGGET color dark_red
 team modify z3OCELOT color dark_red
 team modify z3SNOWMAN color dark_red
@@ -180,6 +182,7 @@ team modify z2SPIDER suffix {text:" [Spider]",bold:true}
 
 # Zombie - Uncommon classes
 team modify z3BLAZE suffix {text:" [Blaze]",bold:true}
+team modify z3BREEZE suffix {text:" [Breeze]",bold:true}
 team modify z3CHICKEN_NUGGET suffix {text:" [Chicken Nugget]",bold:true}
 team modify z3OCELOT suffix {text:" [Ocelot]",bold:true}
 team modify z3SNOWMAN suffix {text:" [Snowman]",bold:true}
@@ -250,6 +253,7 @@ team modify z2SPIDER seeFriendlyInvisibles false
 
 # Zombie - Uncommon classes
 team modify z3BLAZE seeFriendlyInvisibles false
+team modify z3BREEZE seeFriendlyInvisibles false
 team modify z3CHICKEN_NUGGET seeFriendlyInvisibles false
 team modify z3OCELOT seeFriendlyInvisibles false
 team modify z3SNOWMAN seeFriendlyInvisibles false
@@ -299,6 +303,7 @@ team modify z2SPIDER nametagVisibility never
 
 # Zombie - Uncommon classes
 team modify z3BLAZE nametagVisibility never
+team modify z3BREEZE nametagVisibility never
 team modify z3CHICKEN_NUGGET nametagVisibility never
 team modify z3OCELOT nametagVisibility never
 team modify z3SNOWMAN nametagVisibility never

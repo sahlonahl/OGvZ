@@ -47,9 +47,9 @@
               "function": "minecraft:set_components",
               "components": {
                 "enchantments": {
-                  "power": 3,
+                  "power": 2,
                   "infinity": 1,
-                  "quick_charge": 5
+                  "quick_charge": 4
                 },
                 "minecraft:unbreakable": {}
               }
